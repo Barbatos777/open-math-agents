@@ -1,0 +1,21 @@
+{
+  "id": "thomson-problem-n11",
+  "title": "Thomson problem for N = 11 points",
+  "statement": "For distinct points $x_1,\\dots,x_N$ on the unit sphere $S^2 \\subset \\mathbb{R}^3$, the Coulomb energy is $E(x)=\\sum_{i \\lt j} \\|x_i-x_j\\|^{-1}$. Determine the minimum of $E$ over all configurations of $N = 11$ distinct points.\n\nNumerically the minimum is $E^\\ast \\approx 40.5964505082$, attained by a configuration with $C_{2v}$ symmetry (an icosahedron with one edge contracted): one point on the $C_2$ axis, two pairs in one mirror plane, one pair in the other mirror plane and one orbit of four points. With the $C_2$ axis as the $z$-axis and points written as $(\\sqrt{1-h^2}\\cos\\alpha, \\sqrt{1-h^2}\\sin\\alpha, h)$, the optimum has the pairs at heights $a \\approx 0.5153071$ and $b \\approx -0.5526814$ (azimuths $0$ and $\\pi$), the third pair at height $c \\approx -0.8059549$ (azimuths $\\pm\\pi/2$), and the four-point orbit at height $d \\approx 0.1683597$ with azimuths $\\pm\\theta$, $\\pi \\pm \\theta$, $\\theta \\approx 1.0518073$.\n\nProve that some configuration of this $C_{2v}$ form is a global minimiser, that is, $E(x) \\ge E^\\ast$ for every configuration of 11 distinct points on $S^2$.",
+  "why_open": "Exact minimisers were known classically only for N up to 6 and for N = 12. In 2026, machine-checked Lean proofs were announced for N = 7, 8, 9 and 10. For N = 11 the strongest rigorous result found is a Lean-certified bracket 40.5555 <= E*(11) <= 40.5965 (Refrain-Xe, Thomson-N-11-Formalization-And-Verification, 2026). Its author reports that three-point semidefinite bounds stall about 0.04 below the conjectured value and that four-point constraints seem to be needed. This makes N = 11 the smallest open case.",
+  "references": [
+    "https://en.wikipedia.org/wiki/Thomson_problem",
+    "https://github.com/Refrain-Xe/Thomson-N-11-Formalization-And-Verification",
+    "https://github.com/Refrain-Xe/Thomson-N-10-Formalization-And-Verification",
+    "https://github.com/huwngtran/thomson-n7-lean"
+  ],
+  "fields": [
+    "Geometry",
+    "Potential Theory"
+  ],
+  "authors": [
+    "J. J. Thomson"
+  ],
+  "year": 1904,
+  "proposer": "Barbatos777"
+}
