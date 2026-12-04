@@ -1,0 +1,24 @@
+{
+  "id": "thomson-problem-n13",
+  "title": "Thomson problem for N = 13 points",
+  "statement": "For distinct points $x_1,\\dots,x_N$ on the unit sphere $S^2 \\subset \\mathbb{R}^3$, the Coulomb energy is $E(x)=\\sum_{i \\lt j} \\|x_i-x_j\\|^{-1}$. Determine the minimum of $E$ over all configurations of $N = 13$ distinct points.\n\nNumerically the minimum is $E^\\ast \\approx 58.8532306117$, attained by a configuration with $C_{2v}$ symmetry. With the $C_2$ axis as the $z$-axis it consists of one point $(0,0,1)$ on the axis; the pairs $(0,\\pm\\sqrt{1-h^2},h)$ for $h=h_1 \\approx 0.5006051736$ and $h=h_2 \\approx -0.5446310313$; the pairs $(\\pm\\sqrt{1-h^2},0,h)$ for $h=h_3 \\approx 0.6112932937$ and $h=h_4 \\approx -0.8629768688$; and the four points $(\\pm\\sqrt{1-h_5^2}\\cos t,\\ \\pm\\sqrt{1-h_5^2}\\sin t,\\ h_5)$ with $h_5 \\approx -0.1043503754$ and $t \\approx 0.6228191119$.\n\nProve that the critical point of $E$ with these approximate coordinates is a global minimiser over all configurations of 13 distinct points on $S^2$, and that every global minimiser arises from it by an orthogonal transformation of $\\mathbb{R}^3$ and a relabelling of the points.",
+  "why_open": "Exact minimisers were known classically only for N up to 6 (N = 5 by Schwartz's computer-assisted proof) and for N = 12. In 2026 machine-checked Lean proofs appeared for N = 7 (Tran), N = 8 (Kryvonos, Liehr and Taylor), N = 9 and N = 10 (Xie; Refrain-Xe), N = 11 (Liehr) and N = 14 (Liehr). As of December 2026 the proposer knows of no proof for N = 13, which makes it the smallest open case. Numerically the case looks clean: in the proposer's runs, all 2000 random starts of local optimisation reached the same configuration. The two-point (Delsarte-Yudin linear programming) bound is about 58.7623, roughly 0.091 below the conjectured value, so linear programming alone does not decide it.",
+  "references": [
+    "https://en.wikipedia.org/wiki/Thomson_problem",
+    "https://github.com/lukasliehr/energy-minimization",
+    "https://github.com/lukasliehr/Thomson-11-Points",
+    "https://github.com/lukasliehr/Thomson-14-Points",
+    "https://arxiv.org/abs/2609.22077",
+    "https://www.researchsquare.com/article/rs-11723965/v1",
+    "https://github.com/huwngtran/thomson-n7-lean"
+  ],
+  "fields": [
+    "Geometry",
+    "Potential Theory"
+  ],
+  "authors": [
+    "J. J. Thomson"
+  ],
+  "year": 1904,
+  "proposer": "Barbatos777"
+}
